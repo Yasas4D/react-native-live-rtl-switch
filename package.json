@@ -1,6 +1,6 @@
 {
   "name": "react-native-live-rtl-switch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Switch a React Native app between LTR and RTL languages (English ⇄ Arabic, Hebrew…) instantly, without restarting the app.",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",

@@ -1,7 +1,7 @@
 # react-native-live-rtl-switch
 
 [![npm](https://img.shields.io/npm/v/react-native-live-rtl-switch.svg)](https://www.npmjs.com/package/react-native-live-rtl-switch)
-[![license](https://img.shields.io/npm/l/react-native-live-rtl-switch.svg)](LICENSE)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Switch a React Native app between left-to-right and right-to-left languages (English ⇄ Arabic, Hebrew, Persian, Urdu…) **instantly, without restarting the app**.
 
